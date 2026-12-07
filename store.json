@@ -37,10 +37,29 @@
       "category": "Dragon",
       "author": "Antho",
       "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "3. Capucine et le dragons des récifs",
+      "description": "Capucine et le dragons des récifs",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/3-capucine-et-le-dragons-des-recifs.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/3-capucine-et-le-dragons-des-recifs.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/3-capucine-et-le-dragons-des-recifs/3-capucine-et-le-dragons-des-recifs.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T09:04:40Z",
+      "updated_at": "2026-12-07T09:04:40Z",
+      "uuid": "ffffff-1a2298339a0",
+      "version": "6",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
     }
   ],
   "banner": {
-    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.jpg",
+    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/3-capucine-et-le-dragons-des-recifs.jpg",
     "background": "#2e144b",
     "link": "https://github.com/spideytoto/histoires-des-filles-fleurs"
   }
