@@ -18,14 +18,8 @@
       "category": "Dragon",
       "author": "Antho",
       "voice": "Piper Béatrice"
-    }
-  ],
-  "banner": {
-    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg",
-    "background": "#2e144b",
-    "link": "https://github.com/spideytoto/histoires-des-filles-fleurs"
-  },
-  {
+    },
+    {
       "age": 8,
       "title": "2. Capucine et La visite inattendue de Brumaire et de sa famille",
       "description": "Capucine et La visite inattendue de Brumaire et de sa famille",
@@ -101,4 +95,10 @@
       "author": "Antho",
       "voice": "Piper Béatrice"
     }
+  ],
+  "banner": {
+    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg",
+    "background": "#2e144b",
+    "link": "https://github.com/spideytoto/histoires-des-filles-fleurs"
+  }
 }
