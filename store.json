@@ -75,10 +75,29 @@
       "category": "Dragon",
       "author": "Antho",
       "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "5. Capucine et l'île aux dragons",
+      "description": "Capucine part en bateau avec Ardoise vers l'île aux dragons. Les épreuves du dieu de la mer Njord, trois dragons à apprivoiser, et l'Ancienne au sommet. Deux fins.",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/5-capucine-et-l-ile-aux-dragons.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/5-capucine-et-l-ile-aux-dragons.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/5-capucine-et-l-ile-aux-dragons/5-capucine-et-l-ile-aux-dragons.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T13:49:53Z",
+      "updated_at": "2026-12-07T13:49:53Z",
+      "uuid": "capucine-ile-0001",
+      "version": "1",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
     }
   ],
   "banner": {
-    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg",
+    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/5-capucine-et-l-ile-aux-dragons.jpg",
     "background": "#2e144b",
     "link": "https://github.com/spideytoto/histoires-des-filles-fleurs"
   }
