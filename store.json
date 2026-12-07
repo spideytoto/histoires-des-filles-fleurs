@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "age": 8,
+      "title": "1. Capucine et le petit dragon des brumes",
+      "description": "Capucine et le petit dragon des brumes",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/1-capucine-et-le-petit-dragon-des-brumes/1-capucine-et-le-petit-dragon-des-brumes.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T09:03:58Z",
+      "updated_at": "2026-12-07T09:03:58Z",
+      "uuid": "ffffff-1a2293b8c83",
+      "version": "9",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
+    }
+  ],
+  "banner": {
+    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg",
+    "background": "#2e144b",
+    "link": "https://github.com/spideytoto/histoires-des-filles-fleurs"
+  }
+}
