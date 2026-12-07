@@ -18,10 +18,29 @@
       "category": "Dragon",
       "author": "Antho",
       "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "2. Capucine et La visite inattendue de Brumaire et de sa famille",
+      "description": "Capucine et La visite inattendue de Brumaire et de sa famille",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T09:04:17Z",
+      "updated_at": "2026-12-07T09:04:17Z",
+      "uuid": "ffffff-1a22966a971",
+      "version": "5",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
     }
   ],
   "banner": {
-    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg",
+    "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.jpg",
     "background": "#2e144b",
     "link": "https://github.com/spideytoto/histoires-des-filles-fleurs"
   }

@@ -11,3 +11,4 @@ https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/st
 ## Histoires
 
 - [8+] **1. Capucine et le petit dragon des brumes** (version 9) : [télécharger](https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/1-capucine-et-le-petit-dragon-des-brumes/1-capucine-et-le-petit-dragon-des-brumes.zip)
+- [8+] **2. Capucine et La visite inattendue de Brumaire et de sa famille** (version 5) : [télécharger](https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.zip)
