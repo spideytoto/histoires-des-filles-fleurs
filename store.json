@@ -94,6 +94,25 @@
       "category": "Dragon",
       "author": "Antho",
       "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "2.Capucine et la visite de Brumaire",
+      "description": "Le grand dragon Brumaire et sa famille se posent sur la plage. Reconnais les dragons, choisis ton chemin, puis retire l'hameçon sans effrayer personne.",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-de-brumaire.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-de-brumaire.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/2-capucine-et-la-visite-de-brumaire/2-capucine-et-la-visite-de-brumaire.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-21T08:55:23Z",
+      "updated_at": "2026-12-21T08:55:23Z",
+      "uuid": "capucine-ep2i-0001",
+      "version": "1",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper"
     }
   ],
   "banner": {
