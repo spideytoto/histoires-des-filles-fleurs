@@ -113,6 +113,25 @@
       "category": "Dragon",
       "author": "Antho",
       "voice": "Piper"
+    },
+    {
+      "age": 8,
+      "title": "3.Capucine et le dragon des récifs",
+      "description": "La Nuit des Lanternes. Que répondre à Ulf qui se moque ? Pourquoi le dragon des récifs reste-t-il près de la crevasse ? Observe, convaincs Bjorn, et aide le dragon.",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/3-capucine-et-le-dragon-des-recifs.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/3-capucine-et-le-dragon-des-recifs.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/3-capucine-et-le-dragon-des-recifs/3-capucine-et-le-dragon-des-recifs.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-21T08:58:17Z",
+      "updated_at": "2026-12-21T08:58:17Z",
+      "uuid": "capucine-ep3i-0001",
+      "version": "1",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper"
     }
   ],
   "banner": {
