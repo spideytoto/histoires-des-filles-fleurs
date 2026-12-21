@@ -1,5 +1,101 @@
 {
-  "data": [],
+  "data": [
+    {
+      "age": 8,
+      "title": "1. Capucine et le petit dragon des brumes",
+      "description": "Capucine trouve un petit dragon des brumes à l'aile coincée. Choisis trois objets, résous l'énigme de la trace brûlée, puis trouve le bon plan pour le sauver.",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/1-capucine-et-le-petit-dragon-des-brumes.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/1-capucine-et-le-petit-dragon-des-brumes/1-capucine-et-le-petit-dragon-des-brumes.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T13:50:07Z",
+      "updated_at": "2026-12-07T13:50:07Z",
+      "uuid": "capucine-ep1i-0001",
+      "version": "1",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "2. Capucine et La visite inattendue de Brumaire et de sa famille",
+      "description": "Capucine et La visite inattendue de Brumaire et de sa famille",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille/2-capucine-et-la-visite-inattendue-de-brumaire-et-de-sa-famille.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T09:04:17Z",
+      "updated_at": "2026-12-07T09:04:17Z",
+      "uuid": "ffffff-1a22966a971",
+      "version": "5",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "3. Capucine et le dragons des récifs",
+      "description": "Capucine et le dragons des récifs",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/3-capucine-et-le-dragons-des-recifs.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/3-capucine-et-le-dragons-des-recifs.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/3-capucine-et-le-dragons-des-recifs/3-capucine-et-le-dragons-des-recifs.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T09:04:40Z",
+      "updated_at": "2026-12-07T09:04:40Z",
+      "uuid": "ffffff-1a2298339a0",
+      "version": "6",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "4. Capucine et le petit dragon des brumes",
+      "description": "Capucine apprivoise le petit dragon des brumes avant la Nuit des Lanternes. Si elle n'y arrive pas, l'histoire continue.",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/4-capucine-et-le-petit-dragon-des-brumes.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/4-capucine-et-le-petit-dragon-des-brumes.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/4-capucine-et-le-petit-dragon-des-brumes/4-capucine-et-le-petit-dragon-des-brumes.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T09:05:06Z",
+      "updated_at": "2026-12-07T09:05:06Z",
+      "uuid": "capucine-ep4-0001",
+      "version": "3",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
+    },
+    {
+      "age": 8,
+      "title": "5. Capucine et l'île aux dragons",
+      "description": "Capucine part en bateau avec Ardoise vers l'île aux dragons. Les épreuves du dieu de la mer Njord, trois dragons à apprivoiser, et l'Ancienne au sommet. Deux fins.",
+      "thumbs": {
+        "small": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/5-capucine-et-l-ile-aux-dragons.jpg",
+        "medium": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/thumbs/5-capucine-et-l-ile-aux-dragons.jpg"
+      },
+      "download": "https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/5-capucine-et-l-ile-aux-dragons/5-capucine-et-l-ile-aux-dragons.zip",
+      "download_count": 0,
+      "awards": [],
+      "created_at": "2026-12-07T13:49:53Z",
+      "updated_at": "2026-12-07T13:49:53Z",
+      "uuid": "capucine-ile-0001",
+      "version": "1",
+      "category": "Dragon",
+      "author": "Antho",
+      "voice": "Piper Béatrice"
+    }
+  ],
   "banner": {
     "image": "https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/banner.jpg?v=1796674912",
     "background": "#2e144b",
