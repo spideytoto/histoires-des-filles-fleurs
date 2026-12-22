@@ -1,4 +1,4 @@
-# Histoires des filles fleurs
+# Les filles fleurs
 
 Store [Telmi](https://telmi.fr) : histoires interactives de Capucine et Lily-Rose.
 
@@ -15,3 +15,4 @@ https://raw.githubusercontent.com/spideytoto/histoires-des-filles-fleurs/main/st
 - [8+] **3.Capucine et le dragon des récifs** (version 1) : [télécharger](https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/3-capucine-et-le-dragon-des-recifs/3-capucine-et-le-dragon-des-recifs.zip)
 - [8+] **4.Capucine et le nom du petit dragon** (version 4) : [télécharger](https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/4-capucine-et-le-petit-dragon-des-brumes/4-capucine-et-le-petit-dragon-des-brumes.zip)
 - [8+] **5.Capucine et l'île aux dragons** (version 2) : [télécharger](https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/5-capucine-et-l-ile-aux-dragons/5-capucine-et-l-ile-aux-dragons.zip)
+- [8+] **Capucine et l'ile aux fougères** (version 1) : [télécharger](https://github.com/spideytoto/histoires-des-filles-fleurs/releases/download/capucine-et-l-ile-aux-fougeres/capucine-et-l-ile-aux-fougeres.zip)
